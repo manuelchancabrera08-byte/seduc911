@@ -1,0 +1,6 @@
+<?php
+include __DIR__ . "/../includes/conexion.php";
+$res = $db->query('SHOW TABLES');
+while($r = $res->fetch_array()) {
+    echo $r[0] . PHP_EOL;
+}
